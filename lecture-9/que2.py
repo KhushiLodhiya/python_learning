@@ -1,4 +1,4 @@
-# # Object oriented programming
+# Object oriented programming
 # Define a Employee class with attributes role, department, & salary.
 # This class also have a show_detail() method.
 # Create a Engineer class that  inherits  properties  from employee to engineer         
